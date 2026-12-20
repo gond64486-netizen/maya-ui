@@ -124,7 +124,7 @@ class SystemWorker(QThread):
                     "gpu": self.get_gpu_usage(),
                     "disk": self.get_disk_usage(),
                 }
-                
+            
                 self.system_signal.emit(data)
                 
             except Exception as e:
